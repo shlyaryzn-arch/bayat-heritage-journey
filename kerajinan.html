@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Ecotourism </title>
+  <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
+
+  <style>
+
+    body {
+      margin: 0;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #ffffff 60%, #e8f9f1 100%);
+      color: #333;
+      line-height: 1.6;
+    }
+
+   header {
+  background: 
+    linear-gradient(rgba(30,77,77,0.55), rgba(30,77,77,0.55)), 
+    url('header.jpeg') no-repeat center/cover;
+  color: white;
+  text-align: center;
+  display: flex;
+      justify-content: center;
+      align-items: center;
+  padding: 80px 20px;   /* tinggi banner */
+}
+
+
+
+}
+
+   header h1 {
+  font-family: 'Staatliches', sans-serif; /* khusus judul */
+      font-size: 4em;
+      color: white;
+      background-color: rgba(0,0,0,0.5);
+      padding: 20px 40px;
+      border-radius: 12px;
+}
+
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: var(--sunset-coral);
+      border-bottom: 3px solid var(--ocean-blue);
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .card {
+      background: #fff ;
+      border-radius: 15px;
+      margin: 20px 0;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      max-width: 350px;
+      object-fit: cover;
+    }
+
+    .card div {
+      padding: 20px;
+      flex: 1;
+    }
+
+    footer {
+      background: var(#3b6978);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9em;
+    }
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      .card {
+        flex-direction: column;
+      }
+      .card img {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+  <h1>
+    The Result of Creative Hands
+  </h1>
+</header>
+
+
+  <section>
+    <h2>KERAJINAN</h2>
+    <div class="card">
+      <img src="batik.jpeg" alt="Batik Kebon Indah Bayat">
+      <div>
+        <h3>Batik Kebon Indah Bayat</h3>
+        <p>
+          Batik Kebon Indah di Bayat dikenal dengan motif tradisional yang khas, dipadukan dengan sentuhan modern.
+          Lokasi ini dikelola komunitas pengrajin yang menjaga kelestarian batik sambil memberdayakan warga sekitar.
+          Wisatawan dapat mengikuti workshop membatik, membeli kain batik autentik, dan mengenal filosofi motif Bayat.
+        </p>
+        <p><b>Lokasi:</b> Desa Kebon, Bayat, Klaten<br>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="gerabah.jpeg" alt="Gerabah Bayat">
+      <div>
+        <h3>Kerajinan Gerabah Bayat</h3>
+        <p>
+          Bayat juga terkenal sebagai sentra gerabah tradisional. Produk gerabahnya masih dibuat dengan teknik manual,
+          mencerminkan kearifan lokal dan nilai seni yang tinggi. Wisatawan dapat belajar membuat gerabah dan membeli
+          berbagai produk rumah tangga maupun hiasan.
+        </p>
+        <p><b>Lokasi:</b> Desa Pagerjurang, Bayat, Klaten<br>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p> Pesona Bayat – Menyatukan Budaya, Religi, dan Alam <br>
+    © 2025 Eksplorasi Bayat</p>
+  </footer>
+
+</body>
+</html>

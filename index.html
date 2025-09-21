@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bayat Heritage Journey</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdfdfd;
+      color: #333;
+      text-align: center;
+    }
+
+    /* Header dengan background gambar melebar */
+    header {
+      background: url("header 2.jpg") center/cover no-repeat;
+      color: white;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 42px;
+      margin: 0;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+    header p {
+      font-size: 18px;
+      font-style: italic;
+      margin-top: 10px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    }
+
+    main {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      text-align: justify;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    /* Puzzle */
+    .puzzle-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      justify-items: center;
+      margin-top: 30px;
+    }
+    .puzzle {
+      background: #d1ab27;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      width: 180px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+      text-decoration: none;
+    }
+    .puzzle:hover {
+      background: #a1781f;
+      transform: scale(1.05);
+    }
+
+    /* Footer gelap */
+    footer {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BAYAT HERITAGE JOURNEY</h1>
+    <p>Beautiful, Attractive, Youthful, and Amazing Location</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Bayat</h2>
+      <p>
+        Bayat adalah salah satu kecamatan di Kabupaten Klaten, Jawa Tengah. 
+        Bayat merupakan daerah dengan potensi kekayaan alam yang luar biasa. 
+        Potensi tersebut meliputi potensi geologi dimana kecamatan Bayat merupakan pusat penelitian 
+        batuan tertua di Jawa Tengah. Selanjutnya ada banyak keindahan alam lain di Bayat 
+        yang dijadikan tempat wisata. Selain wisata alam, di kecamatan Bayat juga terdapat wisata religi. 
+        Jadi, bagi kamu yang merasa butuh refreshing Bayat adalah lokasi yang tepat untuk itu. 
+        Dengan pemandangannya yang luar biasa indah sesuai untuk mengalihkan perhatian sejenak 
+        dari kesibukan duniawi yang melelahkan. Setelah pikiran jernih tenangkan batin dengan mengunjungi 
+        wisata religi di Bayat. Selesai refreshing tidak lupa pulang membawa buah tangan. 
+        Bayat punya beberapa kerajinan yang menarik. Tertarik untuk mengetahuinya. Check this out!
+      </p>
+    </section>
+
+    <section class="puzzle-container">
+      <a href="alam.html" class="puzzle">Alam</a>
+      <a href="religi.html" class="puzzle">Religi</a>
+      <a href="kerajinan.html" class="puzzle">Kerajinan</a>
+      <a href="peta.html" class="puzzle">Peta Bayat</a>
+    </section>
+  </main>
+
+  <footer>
+    @ Thanks for coming — Bayat, Klaten, Jawa Tengah
+  </footer>
+</body>
+</html>
